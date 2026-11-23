@@ -32,7 +32,7 @@ $(x^{(i)},y^{(i)})$ 第 $i$ 个样本
 
 
 y-hat是估计值：
-![function](image.png)
+![function](images/image.png)
 
 ### 代价函数
 代价函数通过 预测值y-hat 和 目标值y 的差值，即 $\hat{y} - y$，误差error
@@ -44,7 +44,7 @@ $$
 $m$ = number of training examples
 
 其中y-hat又可以写为：
-![cost](image-1.png)
+![cost](images/image-1.png)
 
 最终，我们希望找到**使代价函数变小**的w和b的值
 
@@ -74,18 +74,18 @@ $$
 
 ## 多变量线性回归
 术语： 
-![notation](image-2.png)
+![notation](images/image-2.png)
 
-![formula](image-3.png)
+![formula](images/image-3.png)
 
 ### 多元回归的梯度下降
-![multi](image-4.png)
+![multi](images/image-4.png)
 
 ### 特征缩放
 当你有不同特征*取值范围差异很大*时，可能会导致梯度下降得很慢。
 通过重新缩放不同的特征，可以显著加快下降的速度
 
-![scale ](image-5.png)
+![scale ](images/image-5.png)
 
 #### Z-score 标准化
 经过 z-score 标准化 后，每个 **feature 的 mean（均值）为 0，standard deviation（标准差）为 1**。
@@ -112,4 +112,4 @@ $$
 - 左图：未经 normalization。`size(sqft)` 的取值范围和 variance（方差）远大于 `age`。
 - 中图：第一步，从每个 feature 中减去对应的 mean，使其以 0 为中心。`age` 的变化不太明显，而 `size(sqft)` 明显移到了 0 附近。
 - 右图：第二步，除以对应的 standard deviation。两个 feature 都以 0 为中心，并具有相近的尺度。
-![z-score](image-6.png)
+![z-score](images/image-6.png)
